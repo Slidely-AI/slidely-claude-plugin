@@ -18,15 +18,11 @@ Slidely may propose what it calls design previews, they are not actual slides, t
 
 The previews arrive as a card in the Slidely panel, where the user picks directions. The choice is theirs by default; when they have delegated it to you, send the review through `message_slidely_v1` in this exact shape — the agent matches picks by the labels it wrote:
 
-```
-Create slides from these design inspirations:
-
-Slide ID <id>:
-- <option label>
-- <option label> — Comment : <what to keep or change>
-
-Slide ID <id>: skipped
-```
+- Open with this line: "Create slides from these design inspirations:"
+- For each slide the user picked options for, write "Slide ID", then the slide's id and a colon. Below it, list each picked option on its own line: a dash, then the option's label exactly as Slidely wrote it.
+- When the user said what to keep or change in an option, continue that option's line with " — Comment : " and their note.
+- For a slide with no picks, write "Slide ID", then the slide's id, a colon and the word "skipped".
+- Leave a blank line after the opening line and between slides.
 
 # Scenario 3: User wants to re-design their slide in a different layout
 

@@ -78,7 +78,7 @@ Set the deck up first and open the panel after, so it opens ready to work on:
 2. Set it up:
    - A deck to edit: `initialize_working_presentation_v1` with the file in `files`. It keeps its own design.
    - A template, or a design they named: `initialize_working_presentation_v1` with no file, then `set_design_system_v1` on the chat it returned, with the template in `files` or the name.
-   - A deck they @-mentioned: `start_deck` with the presentationId at the end of its `presentation://slidely/<id>` link.
+   - A deck they @-mentioned: `start_deck` with the presentationId, the id at the very end of their @-mention.
    - A new deck with no template: `initialize_working_presentation_v1` with no file.
 3. Call `open_deck_panel`. Its result says what the conversation has and what to do next; follow it. A new deck without a design opens on the design picker: tell the user in one sentence to choose a design there, and end your reply. To continue a Slidely deck they did not @-mention, open the panel without setting anything up; they pick the deck there.
 4. When they pick a design in the panel, it says so in a message from them ("I've chosen the design … in the Slidely panel.") carrying a hidden note with the presentation id, the chat id and the design. The design is set; do not call a tool to set or confirm it. Use that `chatId` for `message_slidely_v1`, and carry on with the deck.
