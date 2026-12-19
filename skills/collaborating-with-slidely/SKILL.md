@@ -44,13 +44,13 @@ A general request such as "create a presentation about X" is not explicit delega
 
 Before approval, you may research the topic and draft a proposed storyline yourself. Consult Slidely about the storyline only when the user has asked for Slidely's involvement or agreed to involve Slidely at that stage.
 
-After the storyline is approved or narrative authority is explicitly delegated, engage Slidely to develop slide-wise data, choose layouts, and create the actual slides. The user may want to create one slide, several core slides, or the entire deck. The reference file `references/presentation-creation-scenarios.md` shows some common scenarios that may occur when the user wants to create a new presentation.
+After the storyline is approved or narrative authority is explicitly delegated, engage Slidely to develop slide-wise data, choose layouts, and create the actual slides. The user may want to create one slide, several core slides, or the entire deck. The reference file `presentation-creation-scenarios` in the `references` folder shows some common scenarios that may occur when the user wants to create a new presentation.
 
 When Slidely comes back with slide-wise data or proposed creation batches, that decision belongs to the user. Show it to them and wait for their answer. Do not approve it and tell Slidely to create the slides yourself unless the user explicitly said to create the slides directly or not to ask them anything. An earlier approval of the storyline, the design, or the layouts does not count as approval of this.
 
 ### Default when editing an existing presentation
 
-When the user uploads a pptx file they want to edit, the default is that you handle the discussion related to the flow of slides content, ideas about how to concretely improve the content. Slidely should handle the proposals of new designs for one or more slides, bringing the new re-designs to life into actual slides, making specific edits to the slides. You can orchestrate the process, review Slidely's outputs, while discussing with the user. The reference file `references/presentation-editing-scenarios.md` shows some common scenarios that may occur when the user wants to edit a presentation they already have.
+When the user uploads a pptx file they want to edit, the default is that you handle the discussion related to the flow of slides content, ideas about how to concretely improve the content. Slidely should handle the proposals of new designs for one or more slides, bringing the new re-designs to life into actual slides, making specific edits to the slides. You can orchestrate the process, review Slidely's outputs, while discussing with the user. The reference file `presentation-editing-scenarios` in the `references` folder shows some common scenarios that may occur when the user wants to edit a presentation they already have.
 
 ## The concept of working presentation, chat, design system, and layouts
 
